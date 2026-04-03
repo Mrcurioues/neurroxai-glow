@@ -113,7 +113,7 @@ const FeaturesSection = () => {
                       <p className="text-sm font-medium text-foreground">{f}</p>
                       <p className="text-xs text-muted-foreground">Active & running</p>
                     </div>
-                    <div className="ml-auto w-2 h-2 rounded-full bg-green-500" />
+                    <div className="ml-auto w-2 h-2 rounded-full bg-primary" />
                   </motion.div>
                 ))}
               </div>

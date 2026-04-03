@@ -71,9 +71,9 @@ const HeroSection = () => {
         >
           <div className="glass-card p-6 md:p-8 glow-border">
             <div className="flex items-center gap-2 mb-6">
-              <div className="w-3 h-3 rounded-full bg-glow-secondary/80" />
-              <div className="w-3 h-3 rounded-full bg-yellow-500/80" />
-              <div className="w-3 h-3 rounded-full bg-green-500/80" />
+              <div className="w-3 h-3 rounded-full bg-destructive/80" />
+              <div className="w-3 h-3 rounded-full bg-primary/80" />
+              <div className="w-3 h-3 rounded-full bg-accent/80" />
               <span className="ml-3 text-xs text-muted-foreground">NeurroxAI Dashboard</span>
             </div>
             <div className="grid grid-cols-3 gap-4 mb-6">
