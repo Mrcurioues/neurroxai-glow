@@ -1,51 +1,60 @@
-import { Linkedin, Twitter, Instagram } from "lucide-react";
+import { Linkedin, Twitter, Instagram, Sparkles } from "lucide-react";
 
 const Footer = () => (
-  <footer className="border-t border-border/30 py-12">
-    <div className="container">
-      <div className="grid md:grid-cols-4 gap-8 mb-8">
-        <div>
-          <span className="font-display text-xl font-bold">
-            <span className="glow-text">Neurrox</span>
-            <span className="text-foreground">AI</span>
-          </span>
-          <p className="text-sm text-muted-foreground mt-3">
-            Intelligent AI automation for modern businesses.
+  <footer className="border-t border-zinc-100 bg-white py-16">
+    <div className="max-w-7xl mx-auto px-6">
+      <div className="grid md:grid-cols-4 gap-10 mb-12">
+        <div className="space-y-3">
+          <a href="#" className="flex items-center gap-2 font-display text-xl font-bold tracking-tight text-zinc-950">
+            <div className="w-7 h-7 rounded-lg bg-zinc-950 flex items-center justify-center text-white shadow-md">
+              <Sparkles size={16} className="text-orange-500 fill-orange-500/30" />
+            </div>
+            <span className="font-extrabold tracking-wider text-lg">NERROXA</span>
+          </a>
+          <p className="text-xs text-zinc-500 leading-relaxed max-w-xs">
+            Empower your business with AI agents that automate work, optimize workflows, and deliver smarter outcomes.
           </p>
         </div>
         <div>
-          <h4 className="font-semibold text-sm mb-3 text-foreground">Company</h4>
-          <ul className="space-y-2 text-sm text-muted-foreground">
-            <li><a href="#services" className="hover:text-foreground transition-colors">Services</a></li>
-            <li><a href="#pricing" className="hover:text-foreground transition-colors">Pricing</a></li>
-            <li><a href="#results" className="hover:text-foreground transition-colors">Case Studies</a></li>
+          <h4 className="font-bold text-xs uppercase tracking-wider text-zinc-950 mb-4">Company</h4>
+          <ul className="space-y-2.5 text-xs text-zinc-500">
+            <li><a href="#services" className="hover:text-zinc-950 transition-colors">Solutions</a></li>
+            <li><a href="#features" className="hover:text-zinc-950 transition-colors">Features</a></li>
+            <li><a href="#pricing" className="hover:text-zinc-950 transition-colors">Pricing</a></li>
+            <li><a href="#results" className="hover:text-zinc-950 transition-colors">Customers</a></li>
           </ul>
         </div>
         <div>
-          <h4 className="font-semibold text-sm mb-3 text-foreground">Resources</h4>
-          <ul className="space-y-2 text-sm text-muted-foreground">
-            <li><a href="#faq" className="hover:text-foreground transition-colors">FAQ</a></li>
-            <li><a href="#" className="hover:text-foreground transition-colors">Blog</a></li>
-            <li><a href="#" className="hover:text-foreground transition-colors">Privacy Policy</a></li>
+          <h4 className="font-bold text-xs uppercase tracking-wider text-zinc-950 mb-4">Resources</h4>
+          <ul className="space-y-2.5 text-xs text-zinc-500">
+            <li><a href="#faq" className="hover:text-zinc-950 transition-colors">FAQ</a></li>
+            <li><a href="#" className="hover:text-zinc-950 transition-colors">Documentation</a></li>
+            <li><a href="#" className="hover:text-zinc-950 transition-colors">Privacy Policy</a></li>
+            <li><a href="#" className="hover:text-zinc-950 transition-colors">Terms of Service</a></li>
           </ul>
         </div>
         <div>
-          <h4 className="font-semibold text-sm mb-3 text-foreground">Connect</h4>
-          <div className="flex gap-3">
-            <a href="#" className="w-9 h-9 rounded-lg bg-secondary/50 flex items-center justify-center text-muted-foreground hover:text-primary transition-colors">
-              <Twitter size={16} />
+          <h4 className="font-bold text-xs uppercase tracking-wider text-zinc-950 mb-4">Connect</h4>
+          <div className="flex gap-2.5">
+            <a href="#" className="w-9 h-9 rounded-full bg-zinc-100 flex items-center justify-center text-zinc-600 hover:text-zinc-950 hover:bg-zinc-200 transition-colors">
+              <Twitter size={15} />
             </a>
-            <a href="#" className="w-9 h-9 rounded-lg bg-secondary/50 flex items-center justify-center text-muted-foreground hover:text-primary transition-colors">
-              <Linkedin size={16} />
+            <a href="#" className="w-9 h-9 rounded-full bg-zinc-100 flex items-center justify-center text-zinc-600 hover:text-zinc-950 hover:bg-zinc-200 transition-colors">
+              <Linkedin size={15} />
             </a>
-            <a href="#" className="w-9 h-9 rounded-lg bg-secondary/50 flex items-center justify-center text-muted-foreground hover:text-primary transition-colors">
-              <Instagram size={16} />
+            <a href="#" className="w-9 h-9 rounded-full bg-zinc-100 flex items-center justify-center text-zinc-600 hover:text-zinc-950 hover:bg-zinc-200 transition-colors">
+              <Instagram size={15} />
             </a>
           </div>
         </div>
       </div>
-      <div className="border-t border-border/30 pt-6 text-center text-xs text-muted-foreground">
-        © 2026 NeurroxAI. All rights reserved.
+      <div className="border-t border-zinc-100 pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-zinc-400 gap-4">
+        <p>© 2026 NeurroxAI Inc. All rights reserved.</p>
+        <div className="flex gap-6">
+          <a href="#" className="hover:text-zinc-600">Privacy</a>
+          <a href="#" className="hover:text-zinc-600">Terms</a>
+          <a href="#" className="hover:text-zinc-600">Security</a>
+        </div>
       </div>
     </div>
   </footer>

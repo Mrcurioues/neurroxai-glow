@@ -2,28 +2,34 @@ import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 
 const CtaSection = () => (
-  <section id="cta" className="section-padding relative">
-    <div className="gradient-orb w-[600px] h-[600px] bg-glow-primary top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 animate-pulse-glow" />
-    <div className="container relative z-10">
+  <section id="cta" className="section-padding relative overflow-hidden bg-white">
+    <div className="max-w-7xl mx-auto px-6 relative z-10">
       <motion.div
-        initial={{ opacity: 0, scale: 0.95 }}
-        whileInView={{ opacity: 1, scale: 1 }}
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
-        className="glass-card p-12 md:p-20 text-center glow-border max-w-3xl mx-auto"
+        className="bg-gradient-to-br from-zinc-900 via-zinc-950 to-zinc-900 rounded-3xl p-12 md:p-20 text-center relative overflow-hidden text-white shadow-2xl"
       >
-        <h2 className="font-display text-3xl md:text-5xl font-bold mb-4 text-foreground">
-          Ready to <span className="glow-text">Automate</span> Your Business?
-        </h2>
-        <p className="text-muted-foreground mb-8 max-w-md mx-auto">
-          Schedule a free strategy call and discover how AI can transform your operations.
+        {/* Glow ambient decoration inside CTA */}
+        <div className="absolute -right-20 -top-20 w-80 h-80 rounded-full bg-orange-500/20 blur-3xl pointer-events-none" />
+        <div className="absolute -left-20 -bottom-20 w-80 h-80 rounded-full bg-blue-500/10 blur-3xl pointer-events-none" />
+
+
+        <p className="text-zinc-400 mb-10 max-w-lg mx-auto text-sm md:text-base leading-relaxed">
+          Schedule a free strategy call and discover how custom AI agents can transform your operations today.
         </p>
-        <a
-          href="#"
-          className="group inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-primary text-primary-foreground font-semibold hover:brightness-110 transition-all shadow-[0_0_50px_-10px_hsl(var(--primary)/0.6)]"
-        >
-          Book Free Strategy Call
-          <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
-        </a>
+
+        <div className="flex justify-center">
+          <a
+            href="#"
+            className="group px-8 py-3.5 rounded-full bg-white hover:bg-zinc-100 text-zinc-950 font-bold text-sm transition-all duration-300 shadow-xl flex items-center gap-4 active:scale-95"
+          >
+            <span>Book Free Strategy Call</span>
+            <div className="w-8 h-8 rounded-full bg-orange-500 text-white flex items-center justify-center group-hover:translate-x-0.5 transition-transform shadow-md">
+              <ArrowRight size={16} strokeWidth={2.5} />
+            </div>
+          </a>
+        </div>
       </motion.div>
     </div>
   </section>

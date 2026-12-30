@@ -15,7 +15,7 @@ const ProcessSection = () => (
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
-        className="text-center mb-16"
+        className="text-center mb-10 md:mb-16"
       >
         <h2 className="font-display text-3xl md:text-5xl font-bold mb-4">
           Our Simple, <span className="glow-text">Smart Process</span>
